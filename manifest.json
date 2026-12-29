@@ -1,0 +1,10 @@
+{
+  "name": "Calculadora Epidemiológica de Dengue — SIVIGILA",
+  "short_name": "Calc Dengue",
+  "description": "Calculadora epidemiológica y clínica de dengue alineada con SIVIGILA (INS 210/220/580) y GPC Colombia / OPS.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "lang": "es-CO"
+}
